@@ -1,0 +1,547 @@
+{
+ "updated": "2026-12-02 17:04",
+ "series": [
+  {
+   "id": "basics",
+   "title": "패션 기초 사전",
+   "en": "Fashion Basics",
+   "items": [
+    {
+     "id": "B00",
+     "n": 0,
+     "title": "들어가며",
+     "en": "Fashion Basics: Six Lectures on the Words of Dress",
+     "duration": 67,
+     "size": 7193793,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B00.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/B00.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "들어가며"
+      },
+      {
+       "t": 47.4,
+       "title": "목차"
+      }
+     ]
+    },
+    {
+     "id": "B01",
+     "n": 1,
+     "title": "옷의 족보",
+     "en": "A Family Tree of Clothes",
+     "duration": 1543,
+     "size": 187059217,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B01.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/B01.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입"
+      },
+      {
+       "t": 24.4,
+       "title": "들어가며: 옷장 앞의 부부 토론"
+      },
+      {
+       "t": 75.6,
+       "title": "출신이 격식을 정한다: 에스컬레이터 두 대"
+      },
+      {
+       "t": 145.0,
+       "title": "남성복 줄기 1: 연미복에서 라운지 수트까지"
+      },
+      {
+       "t": 322.2,
+       "title": "남성복 줄기 2: 군복에서 온 옷"
+      },
+      {
+       "t": 498.2,
+       "title": "남성복 줄기 3: 작업복에서 온 옷"
+      },
+      {
+       "t": 604.1,
+       "title": "남성복 줄기 4: 스포츠에서 온 옷"
+      },
+      {
+       "t": 749.2,
+       "title": "미국 캠퍼스: 아이비와 프레피"
+      },
+      {
+       "t": 834.1,
+       "title": "20세기 후반부터 지금까지: 풀어지는 제복"
+      },
+      {
+       "t": 927.2,
+       "title": "여성복 줄기: 코르셋에서 걸어 나오다"
+      },
+      {
+       "t": 1157.7,
+       "title": "두 줄기가 만나는 곳"
+      },
+      {
+       "t": 1224.3,
+       "title": "출신으로 격식 맞히기"
+      },
+      {
+       "t": 1318.9,
+       "title": "용어 퀴즈"
+      }
+     ]
+    },
+    {
+     "id": "B02",
+     "n": 2,
+     "title": "상의의 단어들",
+     "en": "Words for the Upper Body",
+     "duration": 1511,
+     "size": 188546303,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B02.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/B02.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입"
+      },
+      {
+       "t": 41.1,
+       "title": "셔츠를 위에서 아래로 해부하기"
+      },
+      {
+       "t": 202.8,
+       "title": "셔츠의 종류"
+      },
+      {
+       "t": 350.0,
+       "title": "블라우스는 셔츠의 다른 이름이 아니다"
+      },
+      {
+       "t": 482.7,
+       "title": "니트의 문법"
+      },
+      {
+       "t": 662.9,
+       "title": "목선으로 부르는 니트들"
+      },
+      {
+       "t": 738.3,
+       "title": "니트의 가족"
+      },
+      {
+       "t": 918.3,
+       "title": "티셔츠 계열"
+      },
+      {
+       "t": 1051.1,
+       "title": "재킷 삼형제와 여성 재킷"
+      },
+      {
+       "t": 1203.4,
+       "title": "상의 핏의 단어"
+      },
+      {
+       "t": 1326.2,
+       "title": "용어 퀴즈"
+      }
+     ]
+    },
+    {
+     "id": "B03",
+     "n": 3,
+     "title": "하의와 원피스의 단어들",
+     "en": "Words for the Lower Body",
+     "duration": 1783,
+     "size": 204921629,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B03.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/B03.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "들어가며"
+      },
+      {
+       "t": 53.1,
+       "title": "바지 한 벌 해부: 허리에서 밑단까지"
+      },
+      {
+       "t": 454.1,
+       "title": "3형제를 가르는 법: 슬랙스, 치노, 청바지"
+      },
+      {
+       "t": 729.0,
+       "title": "나머지 바지 가족"
+      },
+      {
+       "t": 902.1,
+       "title": "모양으로 부르는 이름: 핏의 이름들"
+      },
+      {
+       "t": 1052.9,
+       "title": "스커트의 단어들"
+      },
+      {
+       "t": 1220.7,
+       "title": "원피스와 드레스의 단어들"
+      },
+      {
+       "t": 1381.1,
+       "title": "레깅스와 스타킹: 다리와 신발 사이의 단어들"
+      },
+      {
+       "t": 1489.6,
+       "title": "용어 퀴즈"
+      },
+      {
+       "t": 1733.1,
+       "title": "맺으며"
+      }
+     ]
+    },
+    {
+     "id": "B04",
+     "n": 4,
+     "title": "신발과 소품의 단어들",
+     "en": "Words for Feet and Hands",
+     "duration": 1780,
+     "size": 242211337,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B04.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/B04.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입"
+      },
+      {
+       "t": 46.9,
+       "title": "신발 지도: 부위 이름부터"
+      },
+      {
+       "t": 166.8,
+       "title": "옥스퍼드와 더비: 닫힌 문과 열린 문"
+      },
+      {
+       "t": 304.8,
+       "title": "앞코의 장식: 민무늬에서 구멍 무늬까지"
+      },
+      {
+       "t": 414.2,
+       "title": "끈 없는 남성화: 몽크와 로퍼"
+      },
+      {
+       "t": 540.2,
+       "title": "부츠: 발목을 덮는 신발들"
+      },
+      {
+       "t": 645.8,
+       "title": "스니커즈와 캐주얼 신발"
+      },
+      {
+       "t": 762.5,
+       "title": "여성 신발과 굽의 이름"
+      },
+      {
+       "t": 896.8,
+       "title": "남녀 신발 격식 서열을 나란히"
+      },
+      {
+       "t": 967.4,
+       "title": "신발을 만드는 법과 가죽의 이름"
+      },
+      {
+       "t": 1091.4,
+       "title": "가방의 이름"
+      },
+      {
+       "t": 1200.5,
+       "title": "벨트의 이름"
+      },
+      {
+       "t": 1251.5,
+       "title": "양말과 스타킹의 이름"
+      },
+      {
+       "t": 1310.2,
+       "title": "시계와 안경의 기본 이름"
+      },
+      {
+       "t": 1390.2,
+       "title": "목과 머리와 손의 이름"
+      },
+      {
+       "t": 1468.0,
+       "title": "넥타이와 가슴의 소품"
+      },
+      {
+       "t": 1557.0,
+       "title": "용어 퀴즈"
+      }
+     ]
+    },
+    {
+     "id": "B05",
+     "n": 5,
+     "title": "겉옷의 단어들",
+     "en": "Words for Outerwear",
+     "duration": 1695,
+     "size": 205697210,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B05.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/B05.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 남색 코트가 세 벌인 옷장"
+      },
+      {
+       "t": 92.7,
+       "title": "겉옷을 읽는 다섯 개의 질문"
+      },
+      {
+       "t": 157.2,
+       "title": "부위의 단어들 1: 목 주변"
+      },
+      {
+       "t": 267.6,
+       "title": "부위의 단어들 2: 여밈과 어깨와 등"
+      },
+      {
+       "t": 461.8,
+       "title": "긴 코트의 단어들"
+      },
+      {
+       "t": 725.1,
+       "title": "아내분의 코트 단어들, 그리고 남녀의 짝"
+      },
+      {
+       "t": 928.8,
+       "title": "짧은 아우터의 단어들: 하늘과 전장과 일터에서 온 옷"
+      },
+      {
+       "t": 1098.0,
+       "title": "보온의 단어들: 털, 솜, 양가죽"
+      },
+      {
+       "t": 1251.8,
+       "title": "날씨의 단어들: 바람과 비"
+      },
+      {
+       "t": 1318.6,
+       "title": "아내분의 짧은 아우터 단어들"
+      },
+      {
+       "t": 1382.0,
+       "title": "아우터를 고르는 세 개의 질문"
+      },
+      {
+       "t": 1448.9,
+       "title": "용어 퀴즈 10문항"
+      },
+      {
+       "t": 1672.8,
+       "title": "이번 편의 한 문장"
+      }
+     ]
+    },
+    {
+     "id": "B06",
+     "n": 6,
+     "title": "소재와 격식과 쇼핑의 단어들",
+     "en": "Words for Cloth, Codes and Shops",
+     "duration": 1661,
+     "size": 209989116,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B06.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/B06.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입"
+      },
+      {
+       "t": 26.3,
+       "title": "도입 장면: 라벨 앞의 부부"
+      },
+      {
+       "t": 89.3,
+       "title": "동물에게서 온 섬유"
+      },
+      {
+       "t": 306.5,
+       "title": "식물에게서 온 섬유, 그리고 실크"
+      },
+      {
+       "t": 388.9,
+       "title": "사람이 만든 섬유"
+      },
+      {
+       "t": 500.4,
+       "title": "실을 만들고 원단을 짜는 법"
+      },
+      {
+       "t": 679.8,
+       "title": "자주 나오는 원단 이름 사전"
+      },
+      {
+       "t": 936.5,
+       "title": "라벨 읽는 법"
+      },
+      {
+       "t": 1020.5,
+       "title": "격식 단어: 초대장의 언어를 남녀 짝으로"
+      },
+      {
+       "t": 1146.6,
+       "title": "쇼핑 단어"
+      },
+      {
+       "t": 1305.0,
+       "title": "브랜드 기초 지도"
+      },
+      {
+       "t": 1418.4,
+       "title": "용어 퀴즈"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c100",
+   "title": "패션 코디네이션 100강",
+   "en": "The Grammar of Dress",
+   "items": [
+    {
+     "id": "F27",
+     "n": 27,
+     "title": "자기 대비값 측정",
+     "en": "Measuring Your Contrast",
+     "duration": 995,
+     "size": 103263944,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F27.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F27.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 셔츠가 주인공이었던 증명사진과 둥둥 떠다니는 얼굴"
+      },
+      {
+       "t": 69.2,
+       "title": "대비값이란 무엇인가"
+      },
+      {
+       "t": 135.3,
+       "title": "측정법: 창가에서 5분"
+      },
+      {
+       "t": 245.5,
+       "title": "두 개의 규칙: 상한선과 경계선"
+      },
+      {
+       "t": 314.4,
+       "title": "유형별 처방"
+      },
+      {
+       "t": 425.4,
+       "title": "안경과 머리색과 수염이 숫자를 바꾼다"
+      },
+      {
+       "t": 521.8,
+       "title": "얼굴에도 채도가 있다"
+      },
+      {
+       "t": 590.9,
+       "title": "유형별 기본 셔츠와 얼굴 근처 아이템"
+      },
+      {
+       "t": 651.8,
+       "title": "거리가 멀면 얼굴 대비는 작아진다"
+      },
+      {
+       "t": 691.0,
+       "title": "판정 기준"
+      },
+      {
+       "t": 726.3,
+       "title": "함정 다섯 가지"
+      },
+      {
+       "t": 781.4,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 958.7,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 977.9,
+       "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F28",
+     "n": 28,
+     "title": "계절과 광량",
+     "en": "Season and Light",
+     "duration": 987,
+     "size": 102495563,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F28.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F28.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 매장에서는 형제, 야외에서는 남남"
+      },
+      {
+       "t": 60.1,
+       "title": "빛의 세 가지 변수"
+      },
+      {
+       "t": 161.0,
+       "title": "어두워지면 색이 먼저 사라진다"
+      },
+      {
+       "t": 228.4,
+       "title": "장소별 빛 프로필 다섯 가지"
+      },
+      {
+       "t": 342.1,
+       "title": "흰 셔츠는 반사판이다"
+      },
+      {
+       "t": 414.3,
+       "title": "계절별 팔레트가 이동하는 원리"
+      },
+      {
+       "t": 519.6,
+       "title": "용어 사전: 조건등색"
+      },
+      {
+       "t": 589.4,
+       "title": "자리의 빛을 미리 계산하는 세 질문"
+      },
+      {
+       "t": 642.7,
+       "title": "판정 기준"
+      },
+      {
+       "t": 688.1,
+       "title": "함정 다섯 가지"
+      },
+      {
+       "t": 753.1,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 949.1,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 968.1,
+       "title": "다음 강 예고"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

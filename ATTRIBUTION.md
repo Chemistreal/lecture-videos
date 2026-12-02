@@ -1,0 +1,265 @@
+# 사진 출처
+
+# 사진·글꼴 출처 (B04-02)
+- oxford1.jpg — Wikimedia Commons "Oxford shoe1.jpg", CC BY-SA 3.0 (배경 지움)
+- derby_plain_black.jpg — Wikimedia Commons "Shoe-PlainDerby-Black.jpg", CC0 (배경 지움)
+- derby_tricker_daniel.jpg — Wikimedia Commons "Tricker's Daniel derby shoes.jpg", CC BY-SA 4.0 (배경 지움)
+- 글꼴: Nanum Pen Script, Gaegu, Gowun Dodum — Google Fonts, SIL OFL 1.1
+- 구조도(위에서 본 구두, 단면)는 직접 그린 벡터
+
+## 6편 용어 사진 (위키미디어 공용)
+- 프록코트 (frock coat): File:A fauna of the Tay Basin and Strathmore (1906) (14564974860).jpg — No restrictions — https://commons.wikimedia.org/wiki/File:A_fauna_of_the_Tay_Basin_and_Strathmore_(1906)_(14564974860).jpg
+- 모닝코트 (morning coat): File:Morning Dress LGE.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Morning_Dress_LGE.jpg
+- 라운지 수트 (lounge suit): File:A.E. Sartain, Warden Atlanta Pen. LCCN2016849081.jpg — Public domain — https://commons.wikimedia.org/wiki/File:A.E._Sartain,_Warden_Atlanta_Pen._LCCN2016849081.jpg
+- 턱시도 (tuxedo): File:Men in black tie.jpg — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Men_in_black_tie.jpg
+- 트렌치코트 (trench coat): File:Trench coat.tif — CC0 — https://commons.wikimedia.org/wiki/File:Trench_coat.tif
+- 필드재킷 (field jacket): File:Coat, U.S. Cold Weather Field Jacket, 82nd Airborne emblem.JPG — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Coat,_U.S._Cold_Weather_Field_Jacket,_82nd_Airborne_emblem.JPG
+- 카디건 (cardigan): File:Aran cardigan.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg
+- 초어재킷 (chore jacket): File:Chore Jacket (51080345946).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Chore_Jacket_(51080345946).jpg
+- 워크부츠 (work boots): File:Arbeiterinnenschuhe Deutschlandmuseum Berlin, CC BY-SA 4.0.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Arbeiterinnenschuhe_Deutschlandmuseum_Berlin,_CC_BY-SA_4.0.jpg
+- 폴로 셔츠 (polo shirt): File:Fumarel piqué polo shirt.jpg — CC0 — https://commons.wikimedia.org/wiki/File:Fumarel_piqu%C3%A9_polo_shirt.jpg
+- 버튼다운 셔츠 (button-down shirt): File:HK NP 北角 North Point 電照街 Tin Chiu Street 渣華道 Java Road 海璇 Victoria Harbour 北角匯 North shopping mall Uniqlo clothing shop spring February 2022 Px3 45.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E9%9B%BB%E7%85%A7%E8%A1%97_Tin_Chiu_Street_%E6%B8%A3%E8%8F%AF%E9%81%93_Java_Road_%E6%B5%B7%E7%92%87_Victoria_Harbour_%E5%8C%97%E8%A7%92%E5%8C%AF_North_shopping_mall_Uniqlo_clothing_shop_spring_February_2022_Px3_45.jpg
+- 블레이저 (blazer): File:Blazer.JPG — Public domain — https://commons.wikimedia.org/wiki/File:Blazer.JPG
+- 스니커즈 (sneakers): File:Reebok Royal Glide Ripple Clip shoe.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Reebok_Royal_Glide_Ripple_Clip_shoe.jpg
+- 프레피 (preppy): File:Searchjd.png — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Searchjd.png
+- 비즈니스 캐주얼 (business casual): File:Slightly Business casual Informal wear - pose 2.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Slightly_Business_casual_Informal_wear_-_pose_2.jpg
+- 스트리트웨어 (streetwear): File:2010-06-03 Cool guy in Camden Town.jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:2010-06-03_Cool_guy_in_Camden_Town.jpg
+- 콰이어트 럭셔리 (quiet luxury): File:Loro Piana.jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Loro_Piana.jpg
+- 코르셋 (corset): File:Corset (2024-03-15) 01.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Corset_(2024-03-15)_01.jpg
+- 리틀 블랙 드레스 (little black dress): File:EZURI- Czarna sukienka z kolią 4288.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:EZURI-_Czarna_sukienka_z_koli%C4%85_4288.jpg
+- 디올 뉴룩 (New Look): File:Christian Dior (Moscow exhibition, 2011) 26.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Christian_Dior_(Moscow_exhibition,_2011)_26.jpg
+- 르 스모킹 (Le Smoking): File:Saint Laurent Rive Gauche smoking evening suit.jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Saint_Laurent_Rive_Gauche_smoking_evening_suit.jpg
+- 드레스 셔츠 (dress shirt): File:Arnaud Rousseau Dress Shirt with a Modern Spread Collar.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Arnaud_Rousseau_Dress_Shirt_with_a_Modern_Spread_Collar.jpg
+- 와 셔츠재킷 (shirt jacket): File:Commando Chrono (15478186307).jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Commando_Chrono_(15478186307).jpg
+- 블라우스 (blouse): File:Blouse (ST653 2 01) - Kostuum - Bloeze - MoMu Antwerp.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Blouse_(ST653_2_01)_-_Kostuum_-_Bloeze_-_MoMu_Antwerp.jpg
+- 페어아일 (fair isle): File:Fair Isle knitwear geograph-3936603-by-Julian-Paren.jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Fair_Isle_knitwear_geograph-3936603-by-Julian-Paren.jpg
+- 헨리넥 (henley neck): File:Sawyer Henley shirt.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Sawyer_Henley_shirt.jpg
+- 카디건 (cardigan): File:Aran cardigan.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg
+- 폴로 셔츠 (polo shirt): File:Belarusian Vyshyvanka 2026-10-24 114334.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Belarusian_Vyshyvanka_2026-10-24_114334.jpg
+- 맨투맨과 스웨트셔츠 (sweatshirt): File:AnarchicAdjustment1986.png — CC0 — https://commons.wikimedia.org/wiki/File:AnarchicAdjustment1986.png
+- 수트 재킷 (suit jacket): File:BijanSuit1.jpg — CC0 — https://commons.wikimedia.org/wiki/File:BijanSuit1.jpg
+- 블레이저 (blazer): File:Blazer.JPG — Public domain — https://commons.wikimedia.org/wiki/File:Blazer.JPG
+- 스포츠 코트 (sport coat): File:Donegal tweed norfolk jacket.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Donegal_tweed_norfolk_jacket.jpg
+- 카고 팬츠 (cargo pants): File:08.1600BlockPennsylvaniaAvenue.NW.WDC.2May2011 (5685373770).jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:08.1600BlockPennsylvaniaAvenue.NW.WDC.2May2011_(5685373770).jpg
+- 조거 팬츠 (jogger pants): File:HK TKO Spot mall 將軍澳 Tseung Kwan O 尚德廣場 Sheung Tak Estate Shopping Centre shop 巴雷諾 Baleno Clothing June 2022 Px3 02.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_TKO_Spot_mall_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%B0%9A%E5%BE%B7%E5%BB%A3%E5%A0%B4_Sheung_Tak_Estate_Shopping_Centre_shop_%E5%B7%B4%E9%9B%B7%E8%AB%BE_Baleno_Clothing_June_2022_Px3_02.jpg
+- 반바지 (shorts): File:2010 Run to the Sun Fashion Show in Anchorage Alaska 06.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:2010_Run_to_the_Sun_Fashion_Show_in_Anchorage_Alaska_06.jpg
+- 서스펜더 (suspenders): File:Bow-tie-businessman-fashion-man-1 (24326584635).jpg — CC0 — https://commons.wikimedia.org/wiki/File:Bow-tie-businessman-fashion-man-1_(24326584635).jpg
+- 에이라인 스커트 (A-line skirt): File:Longskirt(Flaretype Flourpattern).jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Longskirt(Flaretype_Flourpattern).jpg
+- 펜슬 스커트 (pencil skirt): File:Kolas Yotaka - by KUAN-JU HUANG 02.JPG — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kolas_Yotaka_-_by_KUAN-JU_HUANG_02.JPG
+- 플리츠 스커트 (pleated skirt): File:1950s 'Prep Talk' wool plaid skirt suit by Bobbie Brooks (9088329477).jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:1950s_%27Prep_Talk%27_wool_plaid_skirt_suit_by_Bobbie_Brooks_(9088329477).jpg
+- 시스 드레스 (sheath dress): File:1 - 2014 Jing Ulrich Photo.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:1_-_2014_Jing_Ulrich_Photo.jpg
+- 니트 원피스 (knit dress): File:Black ribbed opaque tights.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Black_ribbed_opaque_tights.jpg
+- 레깅스 (leggings): File:Bazaar in Iran 2019 02.jpg — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Bazaar_in_Iran_2019_02.jpg
+- 과 타이츠 (tights): File:A stylish woman stands indoors holding a vintage bag.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_stylish_woman_stands_indoors_holding_a_vintage_bag.jpg
+- 옥스퍼드 (Oxford): File:Acorn captoes side.JPG — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Acorn_captoes_side.JPG
+- 더비 (Derby): File:A plein Derby with Captoe.jpg — CC0 — https://commons.wikimedia.org/wiki/File:A_plein_Derby_with_Captoe.jpg
+- 브로그 (brogue): File:2016 366 316 Stepping Out (25291748949).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:2016_366_316_Stepping_Out_(25291748949).jpg
+- 홀컷 (wholecut): File:NavyWholeCut.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:NavyWholeCut.jpg
+- 몽크 (monk strap): File:Black double monk strap.jpg — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Black_double_monk_strap.jpg
+- 로퍼 (loafer): File:01828jfPhat Classic Perry Ellis Americafvf 04.jpg — CC0 — https://commons.wikimedia.org/wiki/File:01828jfPhat_Classic_Perry_Ellis_Americafvf_04.jpg
+- 페니 로퍼 (penny loafer): File:01828jfPhat Classic Perry Ellis Americafvf 03.jpg — CC0 — https://commons.wikimedia.org/wiki/File:01828jfPhat_Classic_Perry_Ellis_Americafvf_03.jpg
+- 태슬 로퍼 (tassel loafer): File:Alden tassel moc.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Alden_tassel_moc.jpg
+- 슬라이드 (slides): File:2023 Klapki Adidas Yeezy Slide (1).jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Klapki_Adidas_Yeezy_Slide_(1).jpg
+- 슬링백 (slingback): File:Azzaro.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Azzaro.jpg
+- 뮬 (mule): File:Damesmuil met hoge hak van roze fluweel, versierd met gouddraad en kralen van parelmoer, BK-KOG-1682-B.jpg — CC0 — https://commons.wikimedia.org/wiki/File:Damesmuil_met_hoge_hak_van_roze_fluweel,_versierd_met_gouddraad_en_kralen_van_parelmoer,_BK-KOG-1682-B.jpg
+- 발레 플랫 (ballet flats): File:Bailarina Bluniq Shoes blanca.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bailarina_Bluniq_Shoes_blanca.jpg
+- 키튼 힐 (kitten heel): File:1950 woman shoe1.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:1950_woman_shoe1.JPG
+- 스웨이드 (suede): File:A Pink Desert Trek Sand Suede.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_Pink_Desert_Trek_Sand_Suede.jpg
+- 페이턴트 (patent): File:Betty Boothroyd's Speaker's shoe1992 (22758890886).jpg — No restrictions — https://commons.wikimedia.org/wiki/File:Betty_Boothroyd%27s_Speaker%27s_shoe1992_(22758890886).jpg
+- 토트 (tote): File:04-QWSTION-FLAP-TOTE-SMALL-SAND-FRONT.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:04-QWSTION-FLAP-TOTE-SMALL-SAND-FRONT.jpg
+- 크로스바디 (crossbody): File:DKNY Mini Flap Crossbody W - SS Crossbody R1513004 Kalbsleder taupe (4) (16688909500).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:DKNY_Mini_Flap_Crossbody_W_-_SS_Crossbody_R1513004_Kalbsleder_taupe_(4)_(16688909500).jpg
+- 메신저 백 (messenger bag): File:FreitagBag.jpg — CC0 — https://commons.wikimedia.org/wiki/File:FreitagBag.jpg
+- 백팩 (backpack): File:Quechua backpack - A.jpg — CC0 — https://commons.wikimedia.org/wiki/File:Quechua_backpack_-_A.jpg
+- 더플코트 (duffle coat): File:202405131519 IMG 6629.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:202405131519_IMG_6629.jpg
+- 얼스터 코트 (Ulster coat): File:Mens Coats 1872 Fashion Plate.jpg — Public domain — https://commons.wikimedia.org/wiki/File:Mens_Coats_1872_Fashion_Plate.jpg
+- 해링턴 재킷 (Harrington jacket): File:Harrington Jacket (51079649513).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Harrington_Jacket_(51079649513).jpg
+- M-65 필드 재킷 (field jacket): File:Air force m-65 field jacket.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Air_force_m-65_field_jacket.jpg
+- 바버 재킷 (Barbour jacket): File:Green Barbour Endurance jacket.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Green_Barbour_Endurance_jacket.jpg
+- 질레 (gilet): File:Bodywarmer met capuchon, kleur blauw, merk Le Coq Sportif, maat XXL, objectnr 86904-4.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bodywarmer_met_capuchon,_kleur_blauw,_merk_Le_Coq_Sportif,_maat_XXL,_objectnr_86904-4.JPG
+- 울 (wool): File:2021-09-05 AsparnZaya Museum Färber.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021-09-05_AsparnZaya_Museum_F%C3%A4rber.jpg
+- 캐시미어 (cashmere): File:100% Kaschmir Wolle vonk kaschmirprodukte.de.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg
+- 알파카 (alpaca): File:Alpaca yarn.jpg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Alpaca_yarn.jpg
+- 모헤어 (mohair): File:Ballet wrap - Flickr - Staindrop.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Ballet_wrap_-_Flickr_-_Staindrop.jpg
+- 실크 (silk): File:"Almgrensrosen"- ett 100 år gammalt mönster 2013.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:%22Almgrensrosen%22-_ett_100_%C3%A5r_gammalt_m%C3%B6nster_2013.JPG
+- 플란넬 (flannel): File:Flannel fabric red and green.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Flannel_fabric_red_and_green.jpg
+- 트위드 (tweed): File:Dunn & Co. jacket in Harris Tweed.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dunn_%26_Co._jacket_in_Harris_Tweed.jpg
+- 개버딘 (gabardine): File:গ্যাবার্ডিন.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A8.jpg
+- 헤링본 (herringbone): File:12 x 12 Herringbone.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:12_x_12_Herringbone.jpg
+- 코듀로이 (corduroy): File:Cordjacke detail.jpg — CC BY-SA 3.0 at — https://commons.wikimedia.org/wiki/File:Cordjacke_detail.jpg
+- 옥스퍼드 셔츠 (oxford shirt): File:HK NP 北角 North Point 電照街 Tin Chiu Street 渣華道 Java Road 海璇 Victoria Harbour 北角匯 North shopping mall Uniqlo clothing shop spring February 2022 Px3 45.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E9%9B%BB%E7%85%A7%E8%A1%97_Tin_Chiu_Street_%E6%B8%A3%E8%8F%AF%E9%81%93_Java_Road_%E6%B5%B7%E7%92%87_Victoria_Harbour_%E5%8C%97%E8%A7%92%E5%8C%AF_North_shopping_mall_Uniqlo_clothing_shop_spring_February_2022_Px3_45.jpg
+- 옥스퍼드 셔츠 (oxford shirt): File:HK TKO 將軍澳 Tseung Kwan O PopCorn mall shop Uniqlo Clothing store July 2022 Px3 29.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_PopCorn_mall_shop_Uniqlo_Clothing_store_July_2022_Px3_29.jpg
+- 옥스퍼드 셔츠 (oxford shirt): File:HK TKO 將軍澳 Tseung Kwan O PopCorn mall shop Uniqlo Clothing Store May 2022 Px3 35.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_PopCorn_mall_shop_Uniqlo_Clothing_Store_May_2022_Px3_35.jpg
+- 흰 셔츠 (white shirt): File:MLK 's Pressed Shirt (8238004651).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:MLK_%27s_Pressed_Shirt_(8238004651).jpg
+- 하늘색 셔츠 (blue shirt): File:A blue shirt with blue clothes and Beret from Yuan Trailor.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_blue_shirt_with_blue_clothes_and_Beret_from_Yuan_Trailor.jpg
+- 하늘색 셔츠 (blue shirt): File:A male model with smart causal wear from Yuen's Trailor.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_male_model_with_smart_causal_wear_from_Yuen%27s_Trailor.jpg
+- 티셔츠 (t-shirt): File:10 years of polish Wikipedia, event T-shirt front side.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:10_years_of_polish_Wikipedia,_event_T-shirt_front_side.JPG
+- 후드 티 (hoodie): File:"Vaccinated" hoodie on sale, reference to COVID-19.jpg — CC0 — https://commons.wikimedia.org/wiki/File:%22Vaccinated%22_hoodie_on_sale,_reference_to_COVID-19.jpg
+- 터틀넥 (turtleneck): File:Maximilian Schell - 1970-1.jpg — Public domain — https://commons.wikimedia.org/wiki/File:Maximilian_Schell_-_1970-1.jpg
+- 터틀넥 (turtleneck): File:En sesión de fotos.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:En_sesi%C3%B3n_de_fotos.jpg
+- 터틀넥 (turtleneck): File:181118 디크런치 명동 버스킹 현호 1.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:181118_%EB%94%94%ED%81%AC%EB%9F%B0%EC%B9%98_%EB%AA%85%EB%8F%99_%EB%B2%84%EC%8A%A4%ED%82%B9_%ED%98%84%ED%98%B8_1.jpg
+- 니트 (sweater): File:"WIN" patterned sweater.JPG — Public domain — https://commons.wikimedia.org/wiki/File:%22WIN%22_patterned_sweater.JPG
+- 니트 (sweater): File:1940 Trachtenstrickjacke anagoria.JPG — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:1940_Trachtenstrickjacke_anagoria.JPG
+- 니트 (sweater): File:020211107 131315 Fashion in 2021, Silesia.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:020211107_131315_Fashion_in_2021,_Silesia.jpg
+- 조끼 (waistcoat): File:Waistcoat.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Waistcoat.jpg
+- 조끼 (waistcoat): File:1959 suit, Kilgour, French and Stanbury Ltd. Glen Uruqhart check, basketweave wool 05.jpg — CC0 — https://commons.wikimedia.org/wiki/File:1959_suit,_Kilgour,_French_and_Stanbury_Ltd._Glen_Uruqhart_check,_basketweave_wool_05.jpg
+- 조끼 (waistcoat): File:Auberginekleurig herenvest, objectnr 21320.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Auberginekleurig_herenvest,_objectnr_21320.JPG
+- 청바지 (jeans): File:501xx-back.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:501xx-back.jpg
+- 청바지 (jeans): File:501xx-front.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:501xx-front.jpg
+- 청바지 (jeans): File:501xx-red-tab-one-side.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:501xx-red-tab-one-side.jpg
+- 패딩 (down jacket): File:100円ショップ カレンダー 2020 (49333438607).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:100%E5%86%86%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97_%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC_2020_(49333438607).jpg
+- 패딩 (down jacket): File:250222 FC 서을 vs 안양 (이시영) 3.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:250222_FC_%EC%84%9C%EC%9D%84_vs_%EC%95%88%EC%96%91_(%EC%9D%B4%EC%8B%9C%EC%98%81)_3.jpg
+- 패딩 (down jacket): File:102 Wolford, pg. de Gràcia 104 (Barcelona), maniquí a l'aparador.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:102_Wolford,_pg._de_Gr%C3%A0cia_104_(Barcelona),_maniqu%C3%AD_a_l%27aparador.jpg
+- 블루종 (bomber jacket): File:20180502 Conrad jacket Cosmosphere.jpg — CC0 — https://commons.wikimedia.org/wiki/File:20180502_Conrad_jacket_Cosmosphere.jpg
+- 데님 재킷 (denim jacket): File:140220 의정부 팬싸인회 대현 3.jpg — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:140220_%EC%9D%98%EC%A0%95%EB%B6%80_%ED%8C%AC%EC%8B%B8%EC%9D%B8%ED%9A%8C_%EB%8C%80%ED%98%84_3.jpg
+- 구두 (dress shoes): File:A pair of Blue branded black loafers.JPG — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:A_pair_of_Blue_branded_black_loafers.JPG
+- 구두 (dress shoes): File:200512-N-BD308-0020 (49919878562).jpg — Public domain — https://commons.wikimedia.org/wiki/File:200512-N-BD308-0020_(49919878562).jpg
+- 캔버스 스니커즈 (canvas sneakers): File:VINTAGE NIKE CANVAS SHOES 20 (4203388524).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:VINTAGE_NIKE_CANVAS_SHOES_20_(4203388524).jpg
+- 캔버스 스니커즈 (canvas sneakers): File:Dr Martens Delray shoes.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dr_Martens_Delray_shoes.jpg
+- 러닝화 (running shoes): File:Altra trail running shoe, Lone Peak, side view.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Altra_trail_running_shoe,_Lone_Peak,_side_view.jpg
+- 러닝화 (running shoes): File:Adidas Adizero Boston 12 Taipei Marathon Collaboration Edition.jpeg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Adidas_Adizero_Boston_12_Taipei_Marathon_Collaboration_Edition.jpeg
+- 넥타이 (necktie): File:13.03.2025 Vizite de informare la Parlamentul Republicii Moldova - 54516524456.jpg — CC0 — https://commons.wikimedia.org/wiki/File:13.03.2025_Vizite_de_informare_la_Parlamentul_Republicii_Moldova_-_54516524456.jpg
+- 넥타이 (necktie): File:Dr Hamed Final Tie Designs (3).tif — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Dr_Hamed_Final_Tie_Designs_(3).tif
+- 보타이 (bow tie): File:Bowtie Batwing.jpg — CC0 — https://commons.wikimedia.org/wiki/File:Bowtie_Batwing.jpg
+- 보타이 (bow tie): File:Bowtie Butterfly.jpg — CC0 — https://commons.wikimedia.org/wiki/File:Bowtie_Butterfly.jpg
+- 보타이 (bow tie): File:Bow-tie-colour-isolated.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Bow-tie-colour-isolated.jpg
+- 머플러 (scarf): File:100% Kaschmir Wolle vonk kaschmirprodukte.de.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg
+- 머플러 (scarf): File:172 Toqi Zargaron, el basar dels joiers (Bukharà), mocadors.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:172_Toqi_Zargaron,_el_basar_dels_joiers_(Bukhar%C3%A0),_mocadors.jpg
+- 장갑 (gloves): File:1 pair lady's kid leather gloves; Dark grayish-brown, probably black originally; 3 pearl buttons at wrist closure; Worn & faded (fce72ba8-2df1-4c51-8cb9-4de9c819e502).jpg — Public domain — https://commons.wikimedia.org/wiki/File:1_pair_lady%27s_kid_leather_gloves;_Dark_grayish-brown,_probably_black_originally;_3_pearl_buttons_at_wrist_closure;_Worn_%26_faded_(fce72ba8-2df1-4c51-8cb9-4de9c819e502).jpg
+- 비니 (beanie): File:Blue knit fleece hat.jpg — Public domain — https://commons.wikimedia.org/wiki/File:Blue_knit_fleece_hat.jpg
+- 벨트 (belt): File:A Leather Belt.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_Leather_Belt.jpg
+- 벨트 (belt): File:1479Taken with Nikon Coolpix AW129.jpg — CC0 — https://commons.wikimedia.org/wiki/File:1479Taken_with_Nikon_Coolpix_AW129.jpg
+- 손목시계 (wristwatch): File:01 Frontal braun.tif — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:01_Frontal_braun.tif
+- 손목시계 (wristwatch): File:132555887445@d.jpeg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:132555887445@d.jpeg
+- 다이버 워치 (diver watch): File:Ancre Wristwatch 1970s 17 Jewels Incabloc (51885919047).jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Ancre_Wristwatch_1970s_17_Jewels_Incabloc_(51885919047).jpg
+- 다이버 워치 (diver watch): File:Elix.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Elix.JPG
+- 다이버 워치 (diver watch): File:Kander diver wristwatch.jpg — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Kander_diver_wristwatch.jpg
+- 안경 (glasses): File:RCHorn.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:RCHorn.jpg
+- 안경 (glasses): File:Horn-rimmed and browline glasses.JPG — Public domain — https://commons.wikimedia.org/wiki/File:Horn-rimmed_and_browline_glasses.JPG
+- 안경 (glasses): File:Per Ahlmark, 2005.jpg — Attribution — https://commons.wikimedia.org/wiki/File:Per_Ahlmark,_2005.jpg
+- 서류가방 (briefcase): File:348 Центр меддопомоги after.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:348_%D0%A6%D0%B5%D0%BD%D1%82%D1%80_%D0%BC%D0%B5%D0%B4%D0%B4%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B8_after.jpg
+- 글렌 체크 (glen check): File:Glen Plaid aka Prince of Wales check pattern.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Glen_Plaid_aka_Prince_of_Wales_check_pattern.JPG
+- 체크 (tartan): File:Blanket Plad.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Blanket_Plad.jpg
+- 체크 (tartan): File:Design pattern used for rosarian girls' blouse, skirt, and belt.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Design_pattern_used_for_rosarian_girls%27_blouse,_skirt,_and_belt.jpg
+- 핀스트라이프 (pinstripe): File:Adam Silver.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Adam_Silver.jpg
+- 핀스트라이프 (pinstripe): File:Alexandrebeaudoin.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Alexandrebeaudoin.jpg
+- 핀스트라이프 (pinstripe): File:(American Federation of Musicians, ca. Jan. 1947) (LOC) (5189933970) (cropped).jpg — Public domain — https://commons.wikimedia.org/wiki/File:(American_Federation_of_Musicians,_ca._Jan._1947)_(LOC)_(5189933970)_(cropped).jpg
+- 스트라이프 (stripes): File:02123jfClothes shirts pants in Philippinesfvf 03.jpg — CC0 — https://commons.wikimedia.org/wiki/File:02123jfClothes_shirts_pants_in_Philippinesfvf_03.jpg
+- 스트라이프 (stripes): File:02123jfClothes shirts pants in Philippinesfvf 07.jpg — CC0 — https://commons.wikimedia.org/wiki/File:02123jfClothes_shirts_pants_in_Philippinesfvf_07.jpg
+- 깅엄 (gingham): File:Gingham pattern.jpg — Public domain — https://commons.wikimedia.org/wiki/File:Gingham_pattern.jpg
+- 깅엄 (gingham): File:감귤맛초콜릿.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:%EA%B0%90%EA%B7%A4%EB%A7%9B%EC%B4%88%EC%BD%9C%EB%A6%BF.jpg
+- 하운즈투스 (houndstooth): File:Red-white-houndstooth.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Red-white-houndstooth.jpg
+- 하운즈투스 (houndstooth): File:Harristweed12.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Harristweed12.jpg
+- 포켓스퀘어 (pocket square): File:16 pocket squares.jpg — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:16_pocket_squares.jpg
+- 포켓스퀘어 (pocket square): File:160325 케이블TV 방송대상 시상식 동우 4.jpg — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:160325_%EC%BC%80%EC%9D%B4%EB%B8%94TV_%EB%B0%A9%EC%86%A1%EB%8C%80%EC%83%81_%EC%8B%9C%EC%83%81%EC%8B%9D_%EB%8F%99%EC%9A%B0_4.jpg
+- 페도라 (fedora): File:Homburghoed van grijs haarvilt met iets opstaande rand en donker grijs ripsband langs de bol, objectnr 77836.JPG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Homburghoed_van_grijs_haarvilt_met_iets_opstaande_rand_en_donker_grijs_ripsband_langs_de_bol,_objectnr_77836.JPG
+- 페도라 (fedora): File:Hat worn by Congressman Ford.JPG — Public domain — https://commons.wikimedia.org/wiki/File:Hat_worn_by_Congressman_Ford.JPG
+- 수선 (tailor): File:067 Sastre a Stara Čaršija, l'antic basar otomà (Skopje).jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:067_Sastre_a_Stara_%C4%8Car%C5%A1ija,_l%27antic_basar_otom%C3%A0_(Skopje).jpg
+- 수선 (tailor): File:A Muslim tailor with a touch of smile.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_Muslim_tailor_with_a_touch_of_smile.jpg
+- 패킹 (suitcase): File:0027Hb. St. Petersburg. Alexander Blok Memorial Apartment.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:0027Hb._St._Petersburg._Alexander_Blok_Memorial_Apartment.jpg
+- 플레인 토 (plain toe): Vintage 2004 John Lobb — BY 2.0 — https://www.flickr.com/photos/85546319@N04/17713628590
+- 캡 토 (cap toe): IMG_3590 — BY-NC 2.0 — https://www.flickr.com/photos/14612880@N05/51820074160
+- 캡 토 (cap toe): Meermin Cap Toe Oxford in Titan Calf — BY-NC-SA 2.0 — https://www.flickr.com/photos/48134690@N00/37621602415
+- 홀스빗 로퍼 (horsebit loafer): Style No.:SS07151262/$32.90 include freight fee — BY-SA 2.0 — https://www.flickr.com/photos/136228637@N04/23239238129
+- 홀스빗 로퍼 (horsebit loafer): Style No.:SS07151262/$32.90 include freight fee — BY-SA 2.0 — https://www.flickr.com/photos/136228637@N04/23498596962
+- 벨지안 로퍼 (belgian loafer): Women's Belgian loafers, ostrich — BY 2.0 — https://www.flickr.com/photos/36373626@N02/5301684099
+- 베네치안 로퍼 (venetian loafer): A new pair of Clarks black shoes for Christmas & the coming new year DSC_0638 — BY-NC-ND 2.0 — https://www.flickr.com/photos/57035425@N00/23329604334
+- 첼시 부츠 (chelsea boot): Boss Cillos Chelsea-Boot 50271804 Kalbsleder schwarz (2) — BY 2.0 — https://www.flickr.com/photos/130010866@N02/16389435929
+- 첼시 부츠 (chelsea boot): John Baker's Chelsea-Boot Brogue 8663W Veloursleder grau-braun (2) — BY 2.0 — https://www.flickr.com/photos/130010866@N02/15932471543
+- 처커 부츠 (chukka boot): Black chukka boot on dark background — BY 2.0 — https://www.flickr.com/photos/26344495@N05/43923736394
+- 처커 부츠 (chukka boot): Quarter-Century LL Bean 'Woodsman Chukka' Boots 20100522 — BY-NC-ND 2.0 — https://www.flickr.com/photos/81796435@N00/4628154369
+- 데저트 부츠 (desert boot): My second pair Project 365(5) 23/10/2013 — BY-NC-ND 2.0 — https://www.flickr.com/photos/34673186@N03/10440978463
+- 메리 제인 (mary jane): white mary jane shoes — BY-NC-SA 2.0 — https://www.flickr.com/photos/12610845@N08/7624284370
+- 스틸레토 (stiletto): Real Stiletto heels — BY 2.0 — https://www.flickr.com/photos/61132483@N00/13253398953
+- 스틸레토 (stiletto): Casadei #Strappy #Stiletto #Heels #Shoes #Shoeporn — BY-NC-SA 2.0 — https://www.flickr.com/photos/78279034@N04/9661182999
+- 웨지 힐 (wedge heel): wedge — BY-SA 2.0 — https://www.flickr.com/photos/30713600@N00/6933964144
+- 웨지 힐 (wedge heel): floral wedges — BY-NC-SA 2.0 — https://www.flickr.com/photos/10700761@N08/2757789487
+- 굿이어 웰트 (goodyear welt): John Baker's Schnürschuh Brogue Goodyear welted 7806 Kalbsleder schwarz / blau (2) — BY 2.0 — https://www.flickr.com/photos/130010866@N02/16383203590
+- 굿이어 웰트 (goodyear welt): Wear Goodyear welted shoes. Best and cheapest. Solid comfort. Kept by all first-class retailers. [front] — BY 2.0 — https://www.flickr.com/photos/24029425@N06/10158675964
+- 코도반 (cordovan): Alden Shell Cordovan Loafer — BY 2.0 — https://www.flickr.com/photos/85546319@N04/9569970857
+- 코도반 (cordovan): Alden Cigar Shell — BY 2.0 — https://www.flickr.com/photos/85546319@N04/9572767344
+- 브리프케이스 (briefcase): Saddleback Leather briefcase thin — BY-NC-ND 2.0 — https://www.flickr.com/photos/14098704@N00/8553925443
+- 브리프케이스 (briefcase): Saddleback Leather briefcase — BY-NC-ND 2.0 — https://www.flickr.com/photos/28547413@N00/3059715972
+- 숄더백 (shoulder bag): Soho Leather Shoulder Bag — BY-NC-SA 2.0 — https://www.flickr.com/photos/8559009@N02/5429514685
+- 숄더백 (shoulder bag): Vintage G4 12' Powerbook handbag — BY 2.0 — https://www.flickr.com/photos/95267793@N00/2381701367
+- 슬링백 (sling bag): Camera Sling Bag — BY-NC-ND 2.0 — https://www.flickr.com/photos/13597419@N00/492773506
+- 클러치 (clutch): First clutch bag - Orange & denim — BY-NC-SA 2.0 — https://www.flickr.com/photos/30444080@N00/4315711347
+- 클러치 (clutch): A 1930s blue leather clutch bag , LC2009_16 — BY-NC-SA 2.0 — https://www.flickr.com/photos/41006267@N06/4977043982
+- 호보백 (hobo): highbrow hobo bag — BY-NC-SA 2.0 — https://www.flickr.com/photos/66351715@N00/3387636619
+- 버킷백 (bucket bag): mansur gavriel bucket bag large in black/blu. love love love. :) — BY-SA 2.0 — https://www.flickr.com/photos/63319639@N00/15419114375
+- 서스펜더 (suspenders): I debated this morning about wearing a #bowtie, but I ultimately decided to do so. #bowties #bowtiesarecool #bowtiesstillarecool #tie #tieoftheday #beautiesltd #suspenders #braces — BY-NC-SA 2.0 — https://www.flickr.com/photos/8052628@N05/9435490505
+- 서스펜더 (suspenders): worldbraces50.jpg — BY 2.0 — https://www.flickr.com/photos/34124793@N00/446620079
+- 드레스 삭스 (dress socks): S.H.E.E.R. S.O.C.K.S. — BY-NC-ND 2.0 — https://www.flickr.com/photos/55948824@N07/13003517744
+- 드레스 삭스 (dress socks): J.O.H.N. B.O.E.H.N.E.R. — BY-NC-ND 2.0 — https://www.flickr.com/photos/55948824@N07/13002942475
+- 그레나딘 (grenadine): Kent Wang ties — BY-SA 2.0 — https://www.flickr.com/photos/27454212@N00/3969184730
+- 맥 코트 (mac coat): Canada Girl — BY-NC-SA 2.0 — https://www.flickr.com/photos/22326055@N06/3738480053
+- 피코트 (pea coat): Things made in Canada: peacoat in burgundy — BY-NC 2.0 — https://www.flickr.com/photos/18378305@N00/51821892405
+- 피코트 (pea coat): Washington DC - Penn Quarter: United States Navy Memorial - The Lone Sailor — BY-NC-ND 2.0 — https://www.flickr.com/photos/70323761@N00/3670875067
+- 벨티드 랩 코트 (belted wrap coat): belted trench • reversible wrap coat #trenchcoat #beltedcoat #reversiblecoat — BY-NC-ND 2.0 — https://www.flickr.com/photos/52896495@N06/24820635005
+- 벨티드 랩 코트 (belted wrap coat): audrey hepburn & hubert de givenchy - une élégante amitié exhibit, morges, switzerland — BY-NC-ND 2.0 — https://www.flickr.com/photos/25802959@N05/38946956591
+- 코쿤 코트 (cocoon coat): lara-vazquez-madlula-blog-streetstyle-boyfriend-jeans-cocoon-coat-fashion — BY-ND 2.0 — https://www.flickr.com/photos/100708101@N06/12663555903
+- 케이프 코트 (cape coat): Avant garde cape coat #trenchcoat #hoodedcape #camelcoat — BY-NC-ND 2.0 — https://www.flickr.com/photos/52896495@N06/17054013587
+- 케이프 코트 (cape coat): Vintage Meg… As we enter into full-time coat season I was reminded of this shoot I did a little while back with Megan, wearing her then- favourite vintage checkered cape/ coat. Oh & Happy Halloween… #figmentmedia #creatocracy — BY-NC 2.0 — https://www.flickr.com/photos/40595722@N05/10599540643
+- 코치 재킷 (coach jacket): COP0905-防潑水經典coach jacket — BY-NC-SA 2.0 — https://www.flickr.com/photos/95658218@N08/16556827715
+- 코치 재킷 (coach jacket): COP0905-防潑水經典coach jacket — BY-NC-SA 2.0 — https://www.flickr.com/photos/95658218@N08/16475994099
+- 트러커 재킷 (trucker jacket): Levi's leather trucker jacket rare — BY-SA 2.0 — https://www.flickr.com/photos/52779076@N02/6157662003
+- 트러커 재킷 (trucker jacket): Levi's Trucker jacket , rare — BY-SA 2.0 — https://www.flickr.com/photos/52779076@N02/6158205582
+- 라이더 재킷 (rider jacket): Fox Cartel Vintage 90s Crop Leather Biker Jacket — BY-NC 2.0 — https://www.flickr.com/photos/70287706@N08/6379005375
+- 라이더 재킷 (rider jacket): Fox Cartel Vintage 90s Crop Leather Biker Jacket — BY-NC 2.0 — https://www.flickr.com/photos/70287706@N08/6379007153
+- 퀼티드 재킷 (quilted jacket): Lavenham Quilted Jacket — BY-NC-ND 2.0 — https://www.flickr.com/photos/14023638@N07/4176393055
+- 퀼티드 재킷 (quilted jacket): Quilted jacket by No Excess — BY-NC 2.0 — https://www.flickr.com/photos/23669836@N08/5338633687
+- 시어링 재킷 (shearling jacket): Street style: the shearling jacket — BY-NC-ND 2.0 — https://www.flickr.com/photos/38575691@N00/6873455508
+- 시어링 재킷 (shearling jacket): shearling-jacket-beige-isabel-marant-sneakers-streetstyle dior so real sunglasses — BY-NC-SA 2.0 — https://www.flickr.com/photos/116319930@N03/25272657970
+- 파카 (parka): in the antarctic — BY-NC-ND 2.0 — https://www.flickr.com/photos/26993176@N08/8319848260
+- 파카 (parka): 2023 Women Parka Winter Jacket Middle Old Hooded Mid Long Coat Warm Ladies Outwear High Quality Cotton Padded Casual Female Tops4 — PDM 1.0 — https://www.flickr.com/photos/201293456@N03/54383777814
+- 더블브레스티드 (double-breasted): Black Suit — BY 2.0 — https://www.flickr.com/photos/85546319@N04/11355224154
+- 더블브레스티드 (double-breasted): Double Breasted Suit — BY 2.0 — https://www.flickr.com/photos/85546319@N04/13969326482
+- 피크드 라펠 (peaked lapel): Black Burberry Suit — BY 2.0 — https://www.flickr.com/photos/85546319@N04/13972948504
+- 피크드 라펠 (peaked lapel): Notch vs Peak Lapel — BY 2.0 — https://www.flickr.com/photos/85546319@N04/26007050892
+- 메리노 (merino): Merino Wool Sweater - Original Size (1 of 2) — BY-NC-SA 2.0 — https://www.flickr.com/photos/58208360@N00/5065152133
+- 램스울 (lambswool): 328?365. On a chilly day like this comes a sweater handy. At Chasen's, there are plenty of choices. For example these fine lambswool. @chasensmenstore. Pic for Their Instagram account. As a favor to my brother. — BY-ND 2.0 — https://www.flickr.com/photos/74350882@N08/22984759630
+- 램스울 (lambswool): Gant Lambswool Sweater — BY-NC-SA 2.0 — https://www.flickr.com/photos/37996592430@N01/2151936497
+- 리넨 (linen): almond linen shirt. — BY-NC-ND 2.0 — https://www.flickr.com/photos/63914071@N00/12555881385
+- 리넨 (linen): almond linen shirt. — BY-NC-ND 2.0 — https://www.flickr.com/photos/63914071@N00/12555882045
+- 포플린 (poplin): Crisp and polished organic poplin makes this sleeveless shirt we call The Birch a summer must-have. You’ll find comfortable confidence in this white button-up. Dress it up. Dress it down. This sleeveless number is both relaxed and polished any way you wea — BY 2.0 — https://www.flickr.com/photos/87743767@N07/28216888871
+- 샴브레이 (chambray): Nels, Chambray Shirt — BY-SA 2.0 — https://www.flickr.com/photos/11597293@N00/40929943084
+- 샴브레이 (chambray): codiannthomsen: Codi Ann Thomsen x Tradlands Our friend Codi Ann Thomsen wearing our best-selling women’s chambray shirt, The Clare. Get to know Codie, she is an amazing photographer based out of Chicago, Illinois. Check out her site here, and pay special — BY 2.0 — https://www.flickr.com/photos/87743767@N07/21663758949
+- 시어서커 (seersucker): Seersucker Suits Rock — BY-NC-ND 2.0 — https://www.flickr.com/photos/97957060@N00/5744502403
+- 시어서커 (seersucker): buying the seersucker suit — BY-NC 2.0 — https://www.flickr.com/photos/35468156668@N01/3690630009
+- 새틴 (satin): Purple Satin Fabric — BY 2.0 — https://www.flickr.com/photos/9822107@N08/5388204032
+- 새틴 (satin): Pink Satin Fabric — BY 2.0 — https://www.flickr.com/photos/9822107@N08/4195402815
+- 시폰 (chiffon):  — BY-NC 2.0 — https://www.flickr.com/photos/54898675@N05/51717312074
+- 시폰 (chiffon): Cream chiffon blouse w/ lace detailing. Needs to be worn over a cami. — BY-ND 2.0 — https://www.flickr.com/photos/9189954@N03/6957441270
+- 벨벳 (velvet): Haha #OOTD dark blue velvet blazer from Zara Man Barca thanks to @unomarco via Steph Orlino, black polo shirt from data.gov.ph & Lee jeans - Thanks to mi hermano #Tremendous2014 — BY-NC-SA 2.0 — https://www.flickr.com/photos/54191799@N00/12982670604
+- 벨벳 (velvet): Vintage Paul Stuart red velvet blazer — BY-ND 2.0 — https://www.flickr.com/photos/34704744@N00/439979813
+- 블랙 타이 (black tie): Instant Nostalgia — BY 2.0 — https://www.flickr.com/photos/15923063@N00/5702762697
+- 블랙 타이 (black tie): Black Burberry Suit — BY 2.0 — https://www.flickr.com/photos/85546319@N04/13972948504
+- 칵테일 (cocktail): 2020.02.16 Cocktail Attire Only, Washington, DC USA 046 53015 — BY-SA 2.0 — https://www.flickr.com/photos/22526649@N03/49543021883
+- 코트 (overcoat): Things made in Canada: peacoat in burgundy — BY-NC 2.0 — https://www.flickr.com/photos/18378305@N00/51821892405
+- 치노 (chinos): Levi's × Fragment Design Fenom Chino Pants — BY-NC-SA 2.0 — https://www.flickr.com/photos/34064267@N00/5550258344
+- 치노 (chinos): Chino pants — BY-NC-SA 2.0 — https://www.flickr.com/photos/15903334@N03/20541894481
+- 치노 (chinos): Chino Pant Stack — BY 2.0 — https://www.flickr.com/photos/85546319@N04/26222122412
+- 크루넥 (crew neck sweater): Found Sweater — BY-NC 2.0 — https://www.flickr.com/photos/45347195@N00/554671319
+- 크루넥 (crew neck sweater): Lisa with new neckline — BY-NC-ND 2.0 — https://www.flickr.com/photos/7434700@N07/2950158601
+- 크루넥 (crew neck sweater): Asian Amateur Tiffany - Black Sweater and Sunglasses Outdoor Portrait — CC0 1.0 — https://www.flickr.com/photos/194724223@N02/55232796201
+- 브이넥 (v-neck sweater): Men's Scottish Collection V-Neck Sweater Denim — BY 2.0 — https://www.flickr.com/photos/38318393@N07/4897892031
+- 브이넥 (v-neck sweater): Men's Scottish Collection V-Neck Sweater Navy — BY 2.0 — https://www.flickr.com/photos/38318393@N07/4897943001
+- 브이넥 (v-neck sweater): Men's Abercrombie V-Neck Sweater Caramel-1 — BY 2.0 — https://www.flickr.com/photos/38318393@N07/4897936977
+- 니트 타이 (knit tie): Simon and his splendid knitted tie — BY-NC 2.0 — https://www.flickr.com/photos/33103273@N00/9629401234
+- 가죽 재킷 (leather jacket): bootheintight#5 — BY-ND 2.0 — https://www.flickr.com/photos/31058822@N07/2939642514
+- 바람막이 (windbreaker): NEPHESH ANIMA LIMITED WINDBREAKER JACKET — BY-NC-SA 2.0 — https://www.flickr.com/photos/62159392@N02/5688755487
+- 페이즐리 (paisley): paisley pattern working graph (Copy) — BY 2.0 — https://www.flickr.com/photos/22753910@N05/7184572463
+- 페이즐리 (paisley): Paisley patterned Persian table cloth — BY-NC 2.0 — https://www.flickr.com/photos/34427470616@N01/5361160739
+- 색상환 (color wheel): color wheel — BY 2.0 — https://www.flickr.com/photos/10635496@N07/2316833560
+- 색상환 (color wheel): Color Wheel | Color Poster Collection — BY-NC-ND 2.0 — https://www.flickr.com/photos/22090181@N08/3093916722
+- 매장 (menswear store): 7 for all mankind — BY-NC 2.0 — https://www.flickr.com/photos/28964535@N08/5425625227
+- 매장 (menswear store): _OAT6945 — BY-NC-SA 2.0 — https://www.flickr.com/photos/28872586@N00/4175445517
+- 매장 (menswear store): Hugo Boss — BY-NC 2.0 — https://www.flickr.com/photos/28964535@N08/4608582663
+- 흰 셔츠 (white shirt): White dress shirt — BY-NC-SA 2.0 — https://www.flickr.com/photos/82568321@N00/387176648
+- 흰 셔츠 (white shirt): Photo 30: new white dress shirts — BY-NC-SA 2.0 — https://www.flickr.com/photos/62418715@N04/5854790787
+- 가죽 스니커즈 (leather sneakers): Nike Cortez — BY-ND 2.0 — https://www.flickr.com/photos/32642690@N08/3066576271
+- 도트 (polka dots): Polka Dot Tie Top — BY-NC-SA 2.0 — https://www.flickr.com/photos/80155579@N00/1699930535
+- 거울 (mirror): full length mirror jewelry armoire — BY-NC-ND 2.0 — https://www.flickr.com/photos/61492022@N00/9293754445
+- 코튼 (cotton): Herbal Dyed Organic Cotton Fabric — BY-NC-ND 2.0 — https://www.flickr.com/photos/22809114@N08/4954099627
+- 블루종 (bomber jacket): Make yourself a bomber jacket out of a sweatshirt — BY 2.0 — https://www.flickr.com/photos/66755335@N05/15647183471
+- 양말 (socks): DH Dress Socks — BY-NC 2.0 — https://www.flickr.com/photos/75483562@N00/320832230
+- 양말 (socks): Ian's dress socks for prom. It wouldn't be Ian without crazy socks. — BY-NC-ND 2.0 — https://www.flickr.com/photos/14638875@N00/8905461262
