@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 18:26",
+ "updated": "2026-12-02 18:47",
  "series": [
   {
    "id": "basics",
@@ -597,6 +597,122 @@
       },
       {
        "t": 963.7,
+       "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F30",
+     "n": 30,
+     "title": "케이스 시험 2 원거리 3축",
+     "en": "Case Exam Two, The Far Axes",
+     "duration": 1297,
+     "size": 125555940,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F30.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F30.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "들어가며: 첫 번째 체크포인트"
+      },
+      {
+       "t": 48.8,
+       "title": "진행 방법"
+      },
+      {
+       "t": 143.8,
+       "title": "케이스 1부터 5까지"
+      },
+      {
+       "t": 386.9,
+       "title": "케이스 6부터 10까지"
+      },
+      {
+       "t": 637.8,
+       "title": "케이스 11부터 15까지"
+      },
+      {
+       "t": 879.8,
+       "title": "케이스 16부터 20까지"
+      },
+      {
+       "t": 1135.4,
+       "title": "채점과 해석"
+      },
+      {
+       "t": 1216.6,
+       "title": "통과한 당신에게: 다음 단계"
+      },
+      {
+       "t": 1263.6,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 1278.6,
+       "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F98",
+     "n": 98,
+     "title": "연간 캘린더",
+     "en": "The Annual Calendar",
+     "duration": 973,
+     "size": 99377993,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F98.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F98.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 3주짜리 재킷"
+      },
+      {
+       "t": 48.3,
+       "title": "핵심 원리: 세 개의 달력"
+      },
+      {
+       "t": 114.5,
+       "title": "용어 사전"
+      },
+      {
+       "t": 182.0,
+       "title": "월별 운영표"
+      },
+      {
+       "t": 489.8,
+       "title": "생활의 달력 그리기"
+      },
+      {
+       "t": 564.9,
+       "title": "연간 고정 일정 요약"
+      },
+      {
+       "t": 602.1,
+       "title": "신발의 연간 관리"
+      },
+      {
+       "t": 649.9,
+       "title": "12월의 결산: 1년의 로그를 읽는 법"
+      },
+      {
+       "t": 726.0,
+       "title": "판정 기준: 캘린더는 계절 실점의 예방 장치다"
+      },
+      {
+       "t": 750.1,
+       "title": "함정"
+      },
+      {
+       "t": 781.3,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 942.3,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 959.2,
        "title": "다음 강 예고"
       }
      ]
