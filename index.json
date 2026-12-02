@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 17:05",
+ "updated": "2026-12-02 17:25",
  "series": [
   {
    "id": "basics",
@@ -537,6 +537,66 @@
       },
       {
        "t": 968.1,
+       "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F29",
+     "n": 29,
+     "title": "패턴도 색이다",
+     "en": "Pattern as Color Mass",
+     "duration": 980,
+     "size": 109491958,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F29.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F29.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 체크 위의 체크 위의 체크"
+      },
+      {
+       "t": 63.9,
+       "title": "핵심 원리: 멀어지면 패턴은 평균이 된다"
+      },
+      {
+       "t": 151.8,
+       "title": "용어 사전 1: 줄무늬 가족"
+      },
+      {
+       "t": 235.8,
+       "title": "용어 사전 2: 체크 가족"
+      },
+      {
+       "t": 361.5,
+       "title": "용어 사전 3: 작은 무늬와 곡선 무늬"
+      },
+      {
+       "t": 452.3,
+       "title": "패턴의 격식을 정하는 세 변수"
+      },
+      {
+       "t": 520.3,
+       "title": "패턴 혼합 다섯 가지 규칙"
+      },
+      {
+       "t": 646.7,
+       "title": "판정 기준"
+      },
+      {
+       "t": 693.7,
+       "title": "함정 다섯 가지"
+      },
+      {
+       "t": 741.6,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 947.5,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 963.7,
        "title": "다음 강 예고"
       }
      ]
