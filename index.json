@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 19:29",
+ "updated": "2026-12-02 22:13",
  "series": [
   {
    "id": "basics",
@@ -12,8 +12,8 @@
      "title": "들어가며",
      "en": "Fashion Basics: Six Lectures on the Words of Dress",
      "duration": 67,
-     "size": 7193793,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B00.mp4",
+     "size": 1369968,
+     "video": "https://chemistreal.github.io/lecture-videos-1/B00.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/B00.vtt",
      "chapters": [
       {
@@ -32,8 +32,8 @@
      "title": "옷의 족보",
      "en": "A Family Tree of Clothes",
      "duration": 1543,
-     "size": 187059217,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B01.mp4",
+     "size": 32404137,
+     "video": "https://chemistreal.github.io/lecture-videos-1/B01.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/B01.vtt",
      "chapters": [
       {
@@ -96,8 +96,8 @@
      "title": "상의의 단어들",
      "en": "Words for the Upper Body",
      "duration": 1511,
-     "size": 188546303,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B02.mp4",
+     "size": 32104932,
+     "video": "https://chemistreal.github.io/lecture-videos-1/B02.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/B02.vtt",
      "chapters": [
       {
@@ -152,8 +152,8 @@
      "title": "하의와 원피스의 단어들",
      "en": "Words for the Lower Body",
      "duration": 1783,
-     "size": 204921629,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B03.mp4",
+     "size": 36518250,
+     "video": "https://chemistreal.github.io/lecture-videos-1/B03.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/B03.vtt",
      "chapters": [
       {
@@ -204,8 +204,8 @@
      "title": "신발과 소품의 단어들",
      "en": "Words for Feet and Hands",
      "duration": 1780,
-     "size": 242211337,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B04.mp4",
+     "size": 39866830,
+     "video": "https://chemistreal.github.io/lecture-videos-1/B04.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/B04.vtt",
      "chapters": [
       {
@@ -284,8 +284,8 @@
      "title": "겉옷의 단어들",
      "en": "Words for Outerwear",
      "duration": 1695,
-     "size": 205697210,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B05.mp4",
+     "size": 35848794,
+     "video": "https://chemistreal.github.io/lecture-videos-1/B05.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/B05.vtt",
      "chapters": [
       {
@@ -348,8 +348,8 @@
      "title": "소재와 격식과 쇼핑의 단어들",
      "en": "Words for Cloth, Codes and Shops",
      "duration": 1661,
-     "size": 209989116,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/basics/B06.mp4",
+     "size": 35210112,
+     "video": "https://chemistreal.github.io/lecture-videos-1/B06.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/B06.vtt",
      "chapters": [
       {
@@ -415,8 +415,8 @@
      "title": "자기 대비값 측정",
      "en": "Measuring Your Contrast",
      "duration": 995,
-     "size": 103263944,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F27.mp4",
+     "size": 19299341,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F27.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F27.vtt",
      "chapters": [
       {
@@ -483,8 +483,8 @@
      "title": "계절과 광량",
      "en": "Season and Light",
      "duration": 987,
-     "size": 102495563,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F28.mp4",
+     "size": 19222387,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F28.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F28.vtt",
      "chapters": [
       {
@@ -547,8 +547,8 @@
      "title": "패턴도 색이다",
      "en": "Pattern as Color Mass",
      "duration": 980,
-     "size": 109491958,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F29.mp4",
+     "size": 19602999,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F29.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F29.vtt",
      "chapters": [
       {
@@ -607,8 +607,8 @@
      "title": "케이스 시험 2 원거리 3축",
      "en": "Case Exam Two, The Far Axes",
      "duration": 1297,
-     "size": 125555940,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F30.mp4",
+     "size": 23568474,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F30.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F30.vtt",
      "chapters": [
       {
@@ -659,8 +659,8 @@
      "title": "핏은 사이즈가 아니다",
      "en": "Fit Is Not Size",
      "duration": 972,
-     "size": 96130735,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F31.mp4",
+     "size": 18416283,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F31.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F31.vtt",
      "chapters": [
       {
@@ -718,13 +718,225 @@
      ]
     },
     {
+     "id": "F32",
+     "n": 32,
+     "title": "어깨 봉제선 판정",
+     "en": "Reading the Shoulder Seam",
+     "duration": 1018,
+     "size": 19497764,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F32.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F32.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입"
+      },
+      {
+       "t": 24.2,
+       "title": "도입 장면: 어깨 위의 작은 웅덩이"
+      },
+      {
+       "t": 80.4,
+       "title": "왜 어깨가 판사인가"
+      },
+      {
+       "t": 156.8,
+       "title": "어깨끝뼈 찾는 법"
+      },
+      {
+       "t": 218.1,
+       "title": "허용 오차: 몇 미리까지 괜찮은가"
+      },
+      {
+       "t": 262.6,
+       "title": "크면 생기는 증상"
+      },
+      {
+       "t": 326.6,
+       "title": "작으면 생기는 증상"
+      },
+      {
+       "t": 380.9,
+       "title": "용어 사전: 어깨를 둘러싼 말들"
+      },
+      {
+       "t": 465.6,
+       "title": "의도된 드롭과 사이즈 실패의 구분"
+      },
+      {
+       "t": 546.3,
+       "title": "아이템별 판정 차이: 코트, 래글런, 어깨 구조"
+      },
+      {
+       "t": 636.7,
+       "title": "시착 실무: 자세 감별을 매장으로 가져가기"
+      },
+      {
+       "t": 703.8,
+       "title": "판례 6: 한쪽 어깨만 꺼진 재킷"
+      },
+      {
+       "t": 775.2,
+       "title": "판정 기준"
+      },
+      {
+       "t": 815.1,
+       "title": "함정"
+      },
+      {
+       "t": 855.5,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 988.0,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 1003.9,
+       "title": "다음 강의 예고"
+      }
+     ]
+    },
+    {
+     "id": "F33",
+     "n": 33,
+     "title": "암홀과 소매통",
+     "en": "Armhole and Sleeve",
+     "duration": 998,
+     "size": 19400637,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F33.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F33.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입"
+      },
+      {
+       "t": 25.2,
+       "title": "도입 장면: 버스 손잡이와 탈출하는 셔츠"
+      },
+      {
+       "t": 75.5,
+       "title": "용어 사전: 팔이 지나가는 길"
+      },
+      {
+       "t": 191.7,
+       "title": "역설: 높고 작은 구멍이 왜 자유로운가"
+      },
+      {
+       "t": 281.6,
+       "title": "그런데 왜 기성복은 낮은 암홀을 쓰는가"
+      },
+      {
+       "t": 372.7,
+       "title": "소매통: 팔의 부피와 실루엣"
+      },
+      {
+       "t": 445.2,
+       "title": "피치: 소매 주름 읽기"
+      },
+      {
+       "t": 514.3,
+       "title": "동작 시험 다섯 가지"
+      },
+      {
+       "t": 594.9,
+       "title": "겹쳐 입을 때의 소매: 안쪽은 좁게, 바깥은 넓게"
+      },
+      {
+       "t": 694.5,
+       "title": "판정 기준"
+      },
+      {
+       "t": 758.9,
+       "title": "함정"
+      },
+      {
+       "t": 807.7,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 963.0,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 982.2,
+       "title": "다음 강의 예고"
+      }
+     ]
+    },
+    {
+     "id": "F96",
+     "n": 96,
+     "title": "조언의 필터링",
+     "en": "Filtering Advice",
+     "duration": 966,
+     "size": 18573964,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F96.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F96.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 시착실 앞의 네 목소리"
+      },
+      {
+       "t": 65.4,
+       "title": "핵심 원리: 조언 하나에 섞인 세 가지 성분"
+      },
+      {
+       "t": 114.4,
+       "title": "용어 사전"
+      },
+      {
+       "t": 183.1,
+       "title": "1단계: 진술 분류와 번역 질문"
+      },
+      {
+       "t": 267.4,
+       "title": "2단계: 화자별 편향 지도"
+      },
+      {
+       "t": 454.6,
+       "title": "3단계: 채택 판정"
+      },
+      {
+       "t": 520.3,
+       "title": "칭찬도 필터링한다"
+      },
+      {
+       "t": 593.2,
+       "title": "조언을 구하는 법: 좋은 질문이 좋은 조언을 만든다"
+      },
+      {
+       "t": 682.3,
+       "title": "조언 자체를 채점하는 네 질문"
+      },
+      {
+       "t": 714.7,
+       "title": "함정"
+      },
+      {
+       "t": 773.3,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 933.1,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 949.9,
+       "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
      "id": "F97",
      "n": 97,
      "title": "자기 평가 루프",
      "en": "The Feedback Loop",
      "duration": 987,
-     "size": 97841641,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F97.mp4",
+     "size": 18924305,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F97.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F97.vtt",
      "chapters": [
       {
@@ -791,8 +1003,8 @@
      "title": "연간 캘린더",
      "en": "The Annual Calendar",
      "duration": 973,
-     "size": 99377993,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F98.mp4",
+     "size": 18564365,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F98.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F98.vtt",
      "chapters": [
       {
@@ -855,8 +1067,8 @@
      "title": "10년 로드맵",
      "en": "A Ten Year Plan",
      "duration": 967,
-     "size": 98813413,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F99.mp4",
+     "size": 18913530,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F99.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F99.vtt",
      "chapters": [
       {
@@ -923,8 +1135,8 @@
      "title": "졸업 시험",
      "en": "Final Assessment",
      "duration": 1559,
-     "size": 164473156,
-     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F100.mp4",
+     "size": 30105462,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F100.mp4",
      "vtt": "https://chemistreal.github.io/lecture-videos/subs/F100.vtt",
      "chapters": [
       {
