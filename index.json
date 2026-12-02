@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 07:56",
+ "updated": "2026-12-03 08:26",
  "series": [
   {
    "id": "basics",
@@ -408,7 +408,76 @@
    "id": "c100",
    "title": "패션 코디네이션 100강",
    "en": "The Grammar of Dress",
-   "items": []
+   "items": [
+    {
+     "id": "F27",
+     "n": 27,
+     "title": "자기 대비값 측정",
+     "en": "Measuring Your Contrast",
+     "duration": 995,
+     "size": 26833098,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F27.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F27.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 셔츠가 주인공이었던 증명사진과 둥둥 떠다니는 얼굴"
+      },
+      {
+       "t": 69.2,
+       "title": "대비값이란 무엇인가"
+      },
+      {
+       "t": 135.3,
+       "title": "측정법: 창가에서 5분"
+      },
+      {
+       "t": 245.5,
+       "title": "두 개의 규칙: 상한선과 경계선"
+      },
+      {
+       "t": 314.4,
+       "title": "유형별 처방"
+      },
+      {
+       "t": 425.4,
+       "title": "안경과 머리색과 수염이 숫자를 바꾼다"
+      },
+      {
+       "t": 521.8,
+       "title": "얼굴에도 채도가 있다"
+      },
+      {
+       "t": 590.9,
+       "title": "유형별 기본 셔츠와 얼굴 근처 아이템"
+      },
+      {
+       "t": 651.8,
+       "title": "거리가 멀면 얼굴 대비는 작아진다"
+      },
+      {
+       "t": 691.0,
+       "title": "판정 기준"
+      },
+      {
+       "t": 726.3,
+       "title": "함정 다섯 가지"
+      },
+      {
+       "t": 781.4,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 958.7,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 977.9,
+       "title": "다음 강 예고"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
