@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 17:25",
+ "updated": "2026-12-02 18:06",
  "series": [
   {
    "id": "basics",
@@ -598,6 +598,118 @@
       {
        "t": 963.7,
        "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F99",
+     "n": 99,
+     "title": "10년 로드맵",
+     "en": "A Ten Year Plan",
+     "duration": 967,
+     "size": 98813413,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F99.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F99.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 150점과 50점"
+      },
+      {
+       "t": 58.8,
+       "title": "핵심 원리: 옷장의 복리"
+      },
+      {
+       "t": 116.9,
+       "title": "용어 사전"
+      },
+      {
+       "t": 202.6,
+       "title": "축적형 아이템의 네 가지 조건"
+      },
+      {
+       "t": 319.3,
+       "title": "소모형 아이템의 운영"
+      },
+      {
+       "t": 392.5,
+       "title": "10년의 구매 순서"
+      },
+      {
+       "t": 503.6,
+       "title": "변화에 대비하기"
+      },
+      {
+       "t": 572.5,
+       "title": "습관의 축적: 감가가 없는 자산"
+      },
+      {
+       "t": 616.7,
+       "title": "10년 뒤의 옷장"
+      },
+      {
+       "t": 670.4,
+       "title": "판정 기준: 시간이 만드는 5점"
+      },
+      {
+       "t": 710.1,
+       "title": "함정"
+      },
+      {
+       "t": 769.5,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 939.7,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 954.3,
+       "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F100",
+     "n": 100,
+     "title": "졸업 시험",
+     "en": "Final Assessment",
+     "duration": 1559,
+     "size": 164473156,
+     "video": "https://github.com/Chemistreal/lecture-videos/releases/download/c100/F100.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F100.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "시험 안내"
+      },
+      {
+       "t": 108.2,
+       "title": "문항 1에서 5"
+      },
+      {
+       "t": 378.1,
+       "title": "문항 6에서 10"
+      },
+      {
+       "t": 633.8,
+       "title": "문항 11에서 15"
+      },
+      {
+       "t": 894.5,
+       "title": "문항 16에서 20"
+      },
+      {
+       "t": 1189.1,
+       "title": "채점과 판정"
+      },
+      {
+       "t": 1321.3,
+       "title": "졸업 강연: 문외한이라는 오진에서 여기까지"
+      },
+      {
+       "t": 1549.2,
+       "title": "이번 강의의 한 문장"
       }
      ]
     }
