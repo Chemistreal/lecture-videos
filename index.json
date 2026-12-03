@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 08:26",
+ "updated": "2026-12-03 09:09",
  "series": [
   {
    "id": "basics",
@@ -474,6 +474,114 @@
       {
        "t": 977.9,
        "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F28",
+     "n": 28,
+     "title": "계절과 광량",
+     "en": "Season and Light",
+     "duration": 987,
+     "size": 27575198,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F28.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F28.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "도입 장면: 매장에서는 형제, 야외에서는 남남"
+      },
+      {
+       "t": 60.1,
+       "title": "빛의 세 가지 변수"
+      },
+      {
+       "t": 161.0,
+       "title": "어두워지면 색이 먼저 사라진다"
+      },
+      {
+       "t": 228.4,
+       "title": "장소별 빛 프로필 다섯 가지"
+      },
+      {
+       "t": 342.1,
+       "title": "흰 셔츠는 반사판이다"
+      },
+      {
+       "t": 414.3,
+       "title": "계절별 팔레트가 이동하는 원리"
+      },
+      {
+       "t": 519.6,
+       "title": "용어 사전: 조건등색"
+      },
+      {
+       "t": 589.4,
+       "title": "자리의 빛을 미리 계산하는 세 질문"
+      },
+      {
+       "t": 642.7,
+       "title": "판정 기준"
+      },
+      {
+       "t": 688.1,
+       "title": "함정 다섯 가지"
+      },
+      {
+       "t": 753.1,
+       "title": "듣기 케이스"
+      },
+      {
+       "t": 949.1,
+       "title": "이번 강의의 한 문장"
+      },
+      {
+       "t": 968.1,
+       "title": "다음 강 예고"
+      }
+     ]
+    },
+    {
+     "id": "F100",
+     "n": 100,
+     "title": "졸업 시험",
+     "en": "Final Assessment",
+     "duration": 1559,
+     "size": 35144629,
+     "video": "https://chemistreal.github.io/lecture-videos-1/F100.mp4",
+     "vtt": "https://chemistreal.github.io/lecture-videos/subs/F100.vtt",
+     "chapters": [
+      {
+       "t": 0.0,
+       "title": "시험 안내"
+      },
+      {
+       "t": 108.2,
+       "title": "문항 1에서 5"
+      },
+      {
+       "t": 378.1,
+       "title": "문항 6에서 10"
+      },
+      {
+       "t": 633.8,
+       "title": "문항 11에서 15"
+      },
+      {
+       "t": 894.5,
+       "title": "문항 16에서 20"
+      },
+      {
+       "t": 1189.1,
+       "title": "채점과 판정"
+      },
+      {
+       "t": 1321.3,
+       "title": "졸업 강연: 문외한이라는 오진에서 여기까지"
+      },
+      {
+       "t": 1549.2,
+       "title": "이번 강의의 한 문장"
       }
      ]
     }
